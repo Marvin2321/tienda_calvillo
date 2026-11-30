@@ -1,0 +1,3 @@
+-- Dump ficticio de laboratorio
+CREATE TABLE usuarios(id INT, nombre VARCHAR(50), correo VARCHAR(80));
+INSERT INTO usuarios VALUES (1,'Usuario Demo','demo@example.com');

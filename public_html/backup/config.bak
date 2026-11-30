@@ -1,0 +1,5 @@
+# Respaldo de configuración (FICTICIO - laboratorio)
+DB_HOST=localhost
+DB_USER=tienda_admin
+DB_PASS=Fake_Password_123
+SECRET_KEY=clave-falsa-de-laboratorio

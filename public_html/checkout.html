@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+  <html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+                <title>Checkout - Tienda Pruebita</title>
+                <link rel="stylesheet" href="css/style.css">
+    </head>
+<body>
+    <header>
+        <strong>🛒 Tienda Pruebita</strong>
+    <nav><a href="index.html">Catálogo</a><a href="checkout.html">Carrito (<span id="contador">0</span>)</a><a href="pedidos.html">Mis pedidos</a></nav>
+    </header>
+        <main id="checkout"><h1>Finalizar compra</h1>
+        <table id="resumen"></table><br>
+        <form onsubmit="confirmar(event)">
+          <label>Nombre completo<input required name="nombre"></label>
+          <label>Correo<input required type="email" name="correo"></label>
+          <label>Dirección de envío<input required name="direccion"></label>
+          <label>Método de pago (simulado)
+            <select name="pago"><option>Tarjeta terminada en ****1234</option><option>Pago contra entrega</option><option>Transferencia</option></select>
+      </label>
+                <button type="submit">Confirmar pedido</button>
+        </form></main>
+  <footer>PRUEBITA PARA NIKTO</footer>
+  <script src="js/app.js"></script></body></html>
